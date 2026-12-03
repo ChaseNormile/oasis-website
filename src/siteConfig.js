@@ -1,8 +1,8 @@
 // START HERE: update the text and image paths for the actual practice.
 // All names, phone/fax numbers, hours, provider details, and photos should
 // be verified with the office before publishing this site.
-import adityaMuthuImage from '../assests/aditya_muthu.PNG';
-import annaGlickmanImage from '../assests/anna_glickman.PNG';
+import adityaMuthuImage from '../assests/aditya_muthu.webp';
+import annaGlickmanImage from '../assests/anna_glickman.webp';
 import geraldMuthuImage from '../assests/gerald_muthu.PNG';
 
 export const site = {
