@@ -39,7 +39,7 @@ export const site = {
     { day: 'Sunday', time: 'Closed' },
   ],
   phoneDisplay: '(520) 876-0478',
-  phoneHref: '+5208760478', // Example: '+15205550123' once verified
+  phoneHref: '+15208760478', // Example: '+15205550123' once verified
   faxDisplay: '(520) 876-0484',
   addressLine1: '1653 E. McMurray Blvd., Suite 132',
   addressLine2: 'Casa Grande, AZ 85122',

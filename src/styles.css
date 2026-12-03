@@ -186,6 +186,7 @@ img { display: block; width: 100%; }
   .nurse-practitioners-heading p { margin: 12px 0 0; }
   .provider-grid { grid-template-columns: 1fr; gap: 19px; }
   .provider-image { aspect-ratio: 1.28; }
+  .provider-card .provider-image img { object-fit: contain; }
   .contact-layout { grid-template-columns: 1fr; }
   .info-card { padding: 27px 23px; }
   .hours-entry { font-size: 13px; }
