@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="900" viewBox="0 0 800 900" role="img" aria-labelledby="title">
+<title id="title">Illustrated, sunlit medical office waiting room</title>
+<defs>
+  <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#edf4eb"/><stop offset="1" stop-color="#f9f5e9"/></linearGradient>
+  <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e8f2ec"/><stop offset="1" stop-color="#bfd9d3"/></linearGradient>
+  <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#e9ddc7"/><stop offset="1" stop-color="#c6bba6"/></linearGradient>
+  <linearGradient id="chair" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d4a888"/><stop offset="1" stop-color="#bc896d"/></linearGradient>
+  <filter id="shadow"><feGaussianBlur stdDeviation="13"/></filter>
+</defs>
+<path fill="url(#wall)" d="M0 0h800v900H0z"/>
+<path d="M0 592 800 542v358H0Z" fill="url(#floor)"/>
+<path d="M0 596 800 546" stroke="#c6c1b3" stroke-width="5"/>
+<!-- sunny window -->
+<rect x="68" y="130" width="370" height="405" rx="12" fill="#f9f9ec"/>
+<rect x="88" y="150" width="330" height="365" fill="url(#glass)"/>
+<path d="M253 150v365M88 335h330" stroke="#f8f9f2" stroke-width="15"/>
+<path d="m100 498 143-148 171 121v44H100Z" fill="#9cc3b1" opacity=".42"/>
+<path d="m278 515 115-100 20 19v81Z" fill="#75a49d" opacity=".28"/>
+<path d="M92 200 412 157v53L92 260Z" fill="#fff" opacity=".24"/>
+<!-- framed artwork -->
+<rect x="520" y="146" width="180" height="230" rx="6" fill="#dacbb1"/>
+<rect x="534" y="160" width="152" height="202" fill="#f0eee1"/>
+<circle cx="604" cy="220" r="35" fill="#ddc5a0"/>
+<path d="M550 338c25-86 78-103 123-92v96H550Z" fill="#a9c8ae"/>
+<path d="M568 342c31-46 66-61 105-52" fill="none" stroke="#72978b" stroke-width="6"/>
+<!-- overhead light -->
+<path d="M455 0v74" stroke="#a0aaa0" stroke-width="6"/>
+<path d="M369 79q85 78 171 0Z" fill="#f5f1dd" stroke="#b7b7a8" stroke-width="4"/>
+<ellipse cx="455" cy="85" rx="85" ry="13" fill="#ddd6c4"/>
+<!-- reception desk -->
+<path d="M400 474 800 460v238l-400 21Z" fill="#d7d6c6"/>
+<path d="m400 475 400-15v35l-400 17Z" fill="#f5f3e6"/>
+<path d="M421 531 779 513v162l-358 19Z" fill="#c5d2bc"/>
+<path d="M447 543v139M486 543v136M525 539v138M565 537v139M603 533v140M642 531v139M681 530v139M719 527v140M756 522v140" stroke="#b2bca9" stroke-width="2" opacity=".5"/>
+<path d="m401 710 399-23" stroke="#aaad9e" stroke-width="5"/>
+<rect x="559" y="421" width="130" height="18" rx="9" fill="#a9cabc"/>
+<rect x="614" y="389" width="17" height="37" fill="#a3c4af"/>
+<ellipse cx="619" cy="380" rx="38" ry="15" fill="#7b9d87"/>
+<!-- far vase -->
+<path d="M730 449h38l-6 42h-24Z" fill="#b3b8a1"/>
+<path d="M752 447q-4-88 33-120M751 450q-33-113-69-132M751 438q-4-104 12-141" fill="none" stroke="#4a846e" stroke-width="5"/>
+<path d="M758 361q6-40 39-43-2 35-39 43ZM727 373q-36 5-45-28 39-7 45 28ZM756 326q-22-23-6-55 27 23 6 55Z" fill="#77a88c"/>
+<!-- floor shadows -->
+<ellipse cx="267" cy="782" rx="225" ry="40" fill="#8d9480" opacity=".17" filter="url(#shadow)"/>
+<!-- left chair -->
+<g transform="translate(35 0)">
+<path d="M108 662 76 837M292 655l26 181" stroke="#8d816f" stroke-width="15" stroke-linecap="round"/>
+<path d="M77 568q0-35 35-38l157-11q39-2 40 39v113H77Z" fill="url(#chair)"/>
+<path d="M100 560q0-14 14-15l156-10q20-1 20 19v91H100Z" fill="#e0b495"/>
+<path d="M68 650q0-16 18-17l218-8q20 0 21 18l4 28q1 19-18 21l-226 10q-18 0-19-19Z" fill="#c18f74"/>
+<path d="m77 690-4 45M318 685l5 50" stroke="#a27c68" stroke-width="8"/>
+</g>
+<!-- side table -->
+<ellipse cx="462" cy="714" rx="97" ry="23" fill="#8c8e7e" opacity=".15" filter="url(#shadow)"/>
+<ellipse cx="472" cy="660" rx="100" ry="17" fill="#9d8267"/>
+<ellipse cx="472" cy="653" rx="100" ry="15" fill="#ccb99c"/>
+<path d="M472 671v119" stroke="#927b62" stroke-width="11"/>
+<path d="m427 800 45-12 45 12" fill="none" stroke="#927b62" stroke-width="9" stroke-linecap="round"/>
+<!-- plant front -->
+<path d="m578 795-7-86h69l-7 86Z" fill="#d5c2a0"/>
+<path d="M592 711q-17-137-44-184M605 714q39-122 80-137M603 716q-8-158 5-199" fill="none" stroke="#447d67" stroke-width="8"/>
+<path d="M560 600q-63-34-70-91 66 10 70 91ZM627 617q53-71 92-75-4 62-92 75ZM598 562q-51-39-39-92 49 21 39 92ZM610 550q9-67 54-91 13 55-54 91ZM581 668q-66-6-93-42 60-25 93 42ZM635 673q15-58 70-59-8 51-70 59Z" fill="#75a28a"/>
+<path d="M571 715h69" stroke="#a79778" stroke-width="7"/>
+</svg>

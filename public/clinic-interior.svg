@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="760" viewBox="0 0 1000 760" role="img" aria-labelledby="title">
+<title id="title">Illustration of a peaceful office seating area</title>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#e7f0e5"/><stop offset="1" stop-color="#f8efe0"/></linearGradient>
+ <linearGradient id="floor" x2="0" y2="1"><stop stop-color="#e5d7c2"/><stop offset="1" stop-color="#c4ad91"/></linearGradient>
+</defs>
+<path fill="url(#bg)" d="M0 0h1000v760H0z"/>
+<path d="M0 530 1000 504v256H0Z" fill="url(#floor)"/>
+<path d="M0 531 1000 504" stroke="#cbc6b4" stroke-width="5"/>
+<!-- tall window -->
+<rect x="65" y="90" width="410" height="424" rx="8" fill="#fff9e9"/>
+<path d="M84 106h372v391H84Z" fill="#c5ded5"/>
+<path d="M84 390c135-150 268-112 372-158v265H84Z" fill="#9ec4b0" opacity=".7"/>
+<path d="M84 438c116-86 214-110 372-108v167H84Z" fill="#7da999" opacity=".45"/>
+<path d="M268 106v391M84 301h372" stroke="#f4f7e9" stroke-width="14"/>
+<path d="M95 142 451 108v65L95 218Z" fill="#fff" opacity=".25"/>
+<!-- wall art -->
+<rect x="565" y="110" width="245" height="255" rx="6" fill="#c7b59a"/>
+<rect x="578" y="124" width="219" height="226" fill="#f2efe4"/>
+<circle cx="701" cy="214" r="60" fill="#d7c3a4"/>
+<path d="M591 325q64-160 192-85v98H591Z" fill="#abc6b4"/>
+<path d="M591 319q74-92 190-58" fill="none" stroke="#658e7e" stroke-width="6"/>
+<!-- rug -->
+<ellipse cx="590" cy="663" rx="326" ry="63" fill="#eae1ca" opacity=".73"/>
+<!-- chair legs -->
+<path d="M295 568 269 701M524 569l37 132M655 563l-21 137M861 555l27 144" stroke="#817f70" stroke-width="16" stroke-linecap="round"/>
+<!-- chair one -->
+<path d="M273 439q0-40 39-42l191-9q41-3 43 43l3 119-278 10Z" fill="#b99e88"/>
+<path d="M295 439q0-16 18-17l189-9q19 0 19 21v102l-226 8Z" fill="#d0b7a0"/>
+<path d="M260 527q0-21 24-22l242-7q21 0 24 20l7 41q3 23-23 26l-253 12q-24 1-25-23Z" fill="#b3927b"/>
+<!-- chair two -->
+<path d="M640 430q0-40 41-42l180-3q35 0 38 44l6 120-269 6Z" fill="#91ac9c"/>
+<path d="M662 432q0-15 17-17l185-5q12 0 13 17l4 101-219 6Z" fill="#acc4b5"/>
+<path d="M619 526q0-20 24-20l244-8q21 0 21 21l7 36q2 21-22 25l-255 13q-23 1-24-22Z" fill="#789c89"/>
+<!-- table -->
+<ellipse cx="594" cy="613" rx="100" ry="20" fill="#b7a28a"/>
+<ellipse cx="594" cy="608" rx="100" ry="15" fill="#e3d1b2"/>
+<path d="M590 623v77" stroke="#967d68" stroke-width="13"/>
+<path d="m551 710 39-12 40 12" fill="none" stroke="#967d68" stroke-width="10" stroke-linecap="round"/>
+<!-- plant -->
+<path d="M128 653h98l-11 83h-78Z" fill="#d3b99a"/>
+<path d="M174 653q-30-180-89-223M176 654q33-195 119-245M176 654q-11-208 19-273" fill="none" stroke="#4b806a" stroke-width="8"/>
+<path d="M136 525q-90-23-102-87 86 10 102 87ZM218 522q17-88 101-113-3 85-101 113ZM194 457q-42-58-18-111 55 44 18 111ZM127 601q-89 1-115-43 86-35 115 43ZM232 614q30-78 107-71-20 76-107 71Z" fill="#73a38c"/>
+<path d="M125 651h100" stroke="#b4a085" stroke-width="8"/>
+<!-- lamp -->
+<path d="M922 396v229" stroke="#8e9382" stroke-width="8"/>
+<path d="M871 400q50-108 101 0Z" fill="#e9d8b6"/>
+<path d="M901 635h42" stroke="#8e9382" stroke-width="8" stroke-linecap="round"/>
+</svg>
